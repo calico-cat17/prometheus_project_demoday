@@ -10,3 +10,7 @@ __pycache__/
 
 # Virtual environments
 venv/
+.venv/
+
+# Claude Code local settings (로컬 권한 설정, 저장소에 올릴 필요 없음)
+.claude/
