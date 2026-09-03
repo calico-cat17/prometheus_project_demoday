@@ -51,7 +51,7 @@ TILE = 32
 
 # 게임 시작(플레이 진입) 후 이 시간이 지나면 추리 제출 화면이 강제로 뜬다.
 # 추리 제출 자체는 이 시간 전에도 언제든 (/) 할 수 있다.
-DEDUCTION_TIMER_SECONDS = 6 * 60
+DEDUCTION_TIMER_SECONDS = 8 * 60
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 ASSET_DIR = os.path.join(BASE_DIR, "front", "assets")
